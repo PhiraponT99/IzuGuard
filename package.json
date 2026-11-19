@@ -1,5 +1,5 @@
 {
-  "name": "secscan-dashboard",
+  "name": "izuguard",
   "version": "0.1.0",
   "private": true,
   "description": "Web dashboard that scans text and repos for leaked secrets and vulnerable dependencies.",

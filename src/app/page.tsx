@@ -34,7 +34,7 @@ export default function Home() {
 
   return (
     <main style={{ maxWidth: 800, margin: "0 auto", padding: 24 }}>
-      <h1>SecScan Dashboard</h1>
+      <h1>IzuGuard</h1>
       <p>Paste code or config to check for leaked secrets. Nothing is stored.</p>
 
       <textarea

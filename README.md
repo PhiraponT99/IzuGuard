@@ -1,4 +1,4 @@
-# SecScan Dashboard
+# IzuGuard
 
 A small open-source web app (Next.js + TypeScript) that scans pasted text for leaked secrets
 and shows the results in a dashboard. Built as a base for more automated, security-focused workflows.

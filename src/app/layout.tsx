@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 
 export const metadata = {
-  title: "SecScan Dashboard",
+  title: "IzuGuard",
   description: "Scan text for leaked secrets.",
 };
 
